@@ -1,16 +1,22 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import {Routes, Route} from 'react-router-dom'
+
+
 import './App.css'
+import Home from './pages/home.jsx'
+import About from './pages/about.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-      <h1 className="text-3xl font-bold underline text-blue-900">
-      Hello world!
-    </h1>
+     <Routes>
+    
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+    
+    </Routes>
         
     </>
   )
